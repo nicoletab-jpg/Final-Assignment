@@ -1,0 +1,4 @@
+/*! LoyaltyLion SDK loader */
+;import("https://sdk-static.loyaltylion.net/static/2/lion-loader-db47a450bf8ecc0b.js").catch(function (err) {
+  console.error('[LoyaltyLion] failed to load the SDK', err)
+})
